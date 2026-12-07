@@ -61,7 +61,7 @@ repositories:
       homepage: https://pkg.go.dev/github.com/nekrassov01/llcm
       secrets:
         - name: HOMEBREW_TAP_GITHUB_TOKEN
-          value: "${HOMEBREW_TAP_GITHUB_TOKEN}"
+          value: "${ENV_HOMEBREW_TAP_GITHUB_TOKEN}"
 
   - name: s3bytes
     spec:
@@ -70,7 +70,7 @@ repositories:
       homepage: https://pkg.go.dev/github.com/nekrassov01/s3bytes
       secrets:
         - name: HOMEBREW_TAP_GITHUB_TOKEN
-          value: "${HOMEBREW_TAP_GITHUB_TOKEN}"
+          value: "${ENV_HOMEBREW_TAP_GITHUB_TOKEN}"
 
   - name: tlc3
     spec:
@@ -79,7 +79,7 @@ repositories:
       topics: [go, cli, cert, ssl, tls]
       secrets:
         - name: HOMEBREW_TAP_GITHUB_TOKEN
-          value: "${HOMEBREW_TAP_GITHUB_TOKEN}"
+          value: "${ENV_HOMEBREW_TAP_GITHUB_TOKEN}"
 
   - name: backlog-utils
     spec:
@@ -88,7 +88,7 @@ repositories:
       homepage: https://pkg.go.dev/github.com/nekrassov01/backlog-utils
       secrets:
         - name: HOMEBREW_TAP_GITHUB_TOKEN
-          value: "${HOMEBREW_TAP_GITHUB_TOKEN}"
+          value: "${ENV_HOMEBREW_TAP_GITHUB_TOKEN}"
 
   - name: lem
     spec:
@@ -97,7 +97,7 @@ repositories:
       homepage: https://pkg.go.dev/github.com/nekrassov01/lem
       secrets:
         - name: HOMEBREW_TAP_GITHUB_TOKEN
-          value: "${HOMEBREW_TAP_GITHUB_TOKEN}"
+          value: "${ENV_HOMEBREW_TAP_GITHUB_TOKEN}"
 
   - name: ignoresync
     spec:
@@ -106,7 +106,7 @@ repositories:
       topics: [go, cli, s3, kms, git, security]
       secrets:
         - name: HOMEBREW_TAP_GITHUB_TOKEN
-          value: "${HOMEBREW_TAP_GITHUB_TOKEN}"
+          value: "${ENV_HOMEBREW_TAP_GITHUB_TOKEN}"
 
   # -----------
   #  packages
