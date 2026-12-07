@@ -108,6 +108,15 @@ repositories:
         - name: HOMEBREW_TAP_GITHUB_TOKEN
           value: "${ENV_HOMEBREW_TAP_GITHUB_TOKEN}"
 
+  - name: biaslint
+    spec:
+      description: An incredibly annoying Go linter for policing AI-generated code
+      homepage: https://pkg.go.dev/github.com/nekrassov01/biaslint
+      topics: [go, ai, lint]
+      secrets:
+        - name: HOMEBREW_TAP_GITHUB_TOKEN
+          value: "${ENV_HOMEBREW_TAP_GITHUB_TOKEN}"
+
   # -----------
   #  packages
   # -----------
